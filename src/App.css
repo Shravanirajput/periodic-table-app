@@ -1,0 +1,62 @@
+.container {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.groups {
+  display: grid;
+  grid-template-columns: repeat(18, 60px);
+  justify-content: center;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(18, 60px);
+  grid-auto-rows: 60px;
+  gap: 6px;
+  justify-content: center;
+}
+
+.tile {
+  position: relative;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: black;
+}
+
+.tile:hover {
+  transform: scale(1.15);
+  z-index: 2;
+}
+
+.num {
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  font-size: 10px;
+}
+
+.sym {
+  font-size: 18px;
+  font-weight: bold;
+  display: block;
+  margin-top: 18px;
+}
+
+.tooltip {
+  position: fixed;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 8px;
+  border-radius: 6px;
+  pointer-events: none;
+  font-size: 12px;
+}
